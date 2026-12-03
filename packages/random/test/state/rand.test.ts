@@ -37,8 +37,8 @@ describe("rand", () => {
     const stub = installCryptoStub();
 
     const fresh = await importFresh<StateEntry>(statePath);
-    void fresh.rand.source;
-    void fresh.rand.int;
+    expect(fresh.rand.source).toBeTypeOf("function");
+    expect(fresh.rand.int).toBeTypeOf("function");
 
     expect(stub.calls).toEqual([]);
   });

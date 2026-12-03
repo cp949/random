@@ -61,8 +61,8 @@
   "devDependencies": {
     "@repo/oxlint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "oxlint": "1.93.0",
-    "release-it": "^21.1.2",
+    "oxlint": "1.96.0",
+    "release-it": "^21.1.3",
     "typescript": "6.0.3"
   }
 }

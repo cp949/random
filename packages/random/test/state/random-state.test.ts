@@ -199,8 +199,8 @@ it("잘못된 인자면 leaf가 거부하고 source를 호출하지 않는다", 
 it("생성·source 접근·method 참조는 getRandomValues를 호출하지 않는다", () => {
   const stub = installCryptoStub();
   const state = createRandomState();
-  void state.source;
-  void state.int;
+  expect(state.source).toBeTypeOf("function");
+  expect(state.int).toBeTypeOf("function");
 
   expect(stub.calls).toEqual([]);
 });

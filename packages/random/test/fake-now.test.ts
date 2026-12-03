@@ -109,10 +109,7 @@ describe("fakeNow", () => {
     clock.advance();
     clock.rewind();
     clock.set(7);
-    void clock.calls;
-    void clock.calls;
-
-    expect(clock.calls).toBe(0);
+    expect([clock.calls, clock.calls]).toEqual([0, 0]);
   });
 
   it("now를 떼어 내 옵션처럼 넘겨도 같은 시계를 읽는다", () => {
