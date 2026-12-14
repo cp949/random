@@ -27,21 +27,21 @@
     "verify": "pnpm lint && pnpm format:check && pnpm build --force && pnpm check:escompat && pnpm check:root-isolation && pnpm check:baseline && pnpm check:deps && pnpm check:no-dom && pnpm check-types && pnpm test && pnpm check:size-config && pnpm size && pnpm check:pack && pnpm check:consumer"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
+    "@arethetypeswrong/cli": "0.18.6",
     "@size-limit/preset-small-lib": "14.3.0",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "eslint-plugin-es-x": "10.1.0",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "publint": "0.3.25",
     "size-limit": "14.3.0",
-    "turbo": "^2.11.13",
+    "turbo": "^2.11.14",
     "typescript": "6.0.3",
     "typescript-5.7": "npm:typescript@5.7.3",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "5.1.2"
   },
   "engines": {
