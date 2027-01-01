@@ -9,6 +9,6 @@
   "devDependencies": {
     "@repo/oxlint-config": "workspace:*",
     "eslint-plugin-es-x": "10.1.0",
-    "oxlint": "1.98.0"
+    "oxlint": "1.100.0"
   }
 }
